@@ -55,7 +55,7 @@ Resources and tools to help developers of DeFi (Decentralised Finance) and Web 3
 
 ---
 
-DeFi protocols are sometimes reffered to as 'Money Legos' as they are the 'building blocks' of the decentralised financial system that is being built on blockchain technologies. This document aims to be the cement to these Money Legos.
+DeFi protocols are sometimes referred to as 'Money Legos' as they are the 'building blocks' of the decentralised financial system that is being built on blockchain technologies. This document aims to be the cement to these Money Legos.
 
 <br />
 
